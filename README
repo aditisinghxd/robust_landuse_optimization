@@ -1,17 +1,71 @@
-## Repository Structure
+# Repository Structure
 
-```mermaid
-flowchart TD
-    A[main branch] --> B[ZIP Archive]
-    B --> C[OptionA.zip]
-    B --> D[OptionB.zip]
-    B --> E[OptionC.zip]
+This repository contains **three independent implementations** of the project.
 
-    A --> F[OptionA branch]
-    A --> G[OptionB branch]
-    A --> H[OptionC branch]
+## 📂 Branch Organisation
 
-    F --> I[Complete source code for Option A]
-    G --> J[Complete source code for Option B]
-    H --> K[Complete source code for Option C]
+```text
+                           main
+                             │
+         ┌───────────────────┴───────────────────┐
+         │                                       │
+         ▼                                       ▼
+                 📦 ZIP Archives          🌿 Git Branches
+                        │                      │
+        ┌───────────────┼───────────────┐      │
+        │               │               │      │
+        ▼               ▼               ▼      ▼
+   OptionA.zip     OptionB.zip     OptionC.zip
+                                              │
+                       ┌──────────────────────┼──────────────────────┐
+                       │                      │                      │
+                       ▼                      ▼                      ▼
+                OptionA Branch        OptionB Branch        OptionC Branch
+                Complete Source       Complete Source       Complete Source
+                     Code                  Code                  Code
 ```
+
+## 📌 Contents
+
+### 🌿 `main`
+The **main** branch serves as the central distribution branch and contains:
+
+- 📦 `OptionA.zip`
+- 📦 `OptionB.zip`
+- 📦 `OptionC.zip`
+
+These ZIP files allow you to quickly download any implementation without switching branches.
+
+### 🌿 Individual Branches
+
+Each implementation is also maintained in its own dedicated branch:
+
+| Branch | Description |
+|---------|-------------|
+| `OptionA` | Complete source code for Option A |
+| `OptionB` | Complete source code for Option B |
+| `OptionC` | Complete source code for Option C |
+
+Each branch contains the complete project, including its own source code, documentation, and commit history.
+
+---
+
+## 🚀 Getting Started
+
+Choose one of the following approaches:
+
+### Option 1 – Download ZIP
+
+1. Open the **main** branch.
+2. Download the required ZIP archive.
+3. Extract and run the project.
+
+### Option 2 – Switch Branch
+
+1. Click the **Branch** selector.
+2. Select `OptionA`, `OptionB`, or `OptionC`.
+3. Clone or download that branch.
+
+---
+
+> **Note:** The **main** branch is intended only for distributing the ZIP archives. The actual project development and complete source code are maintained within their respective branches.
