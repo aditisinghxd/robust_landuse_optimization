@@ -1,1 +1,17 @@
-# Condensed repository for Robust Land use optimization 
+## Repository Structure
+
+```mermaid
+flowchart TD
+    A[main branch] --> B[ZIP Archive]
+    B --> C[OptionA.zip]
+    B --> D[OptionB.zip]
+    B --> E[OptionC.zip]
+
+    A --> F[OptionA branch]
+    A --> G[OptionB branch]
+    A --> H[OptionC branch]
+
+    F --> I[Complete source code for Option A]
+    G --> J[Complete source code for Option B]
+    H --> K[Complete source code for Option C]
+```
